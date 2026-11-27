@@ -1,0 +1,70 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "Area_total_m2",
+      "Area_constr_m2",
+      "Dormitorios",
+      "NroBanios",
+      "Nro_pisos",
+      "Cocheras",
+      "Antiguedad",
+      "Piscina",
+      "Terraza",
+      "Parrilla",
+      "Sistema_de_seguridad",
+      "Distrito",
+      "Estado_de_Inmueble",
+      "Luminosidad"
+    ],
+    "data": [
+      [
+        798.0,
+        350.0,
+        4.0,
+        3.0,
+        2.0,
+        3.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        "LaMolina",
+        "Muy bueno",
+        "Luminoso"
+      ],
+      [
+        1000.0,
+        470.0,
+        4.0,
+        5.0,
+        2.0,
+        4.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        "LaMolina",
+        "NoEspecifica",
+        "NoEspecifica"
+      ],
+      [
+        378.0,
+        407.0,
+        4.0,
+        5.0,
+        3.0,
+        2.0,
+        4.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        "SanIsidro",
+        "Muy bueno",
+        "NoEspecifica"
+      ]
+    ]
+  }
+}

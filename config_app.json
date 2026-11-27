@@ -1,0 +1,200 @@
+{
+  "titulo": "Tasador de Casas en Lima — Urbania (Grupo 02)",
+  "descripcion": "Soporte predictivo para asesores comerciales de captación inmobiliaria en Lima Metropolitana (Grupo 02).",
+  "modalidad": "regresion",
+  "campos": [
+    {
+      "columna": "Area_total_m2",
+      "etiqueta": "Area_total_m2",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 380.0
+    },
+    {
+      "columna": "Area_constr_m2",
+      "etiqueta": "Area_constr_m2",
+      "tipo": "numero",
+      "control": "numero",
+      "valor": 350.0
+    },
+    {
+      "columna": "Dormitorios",
+      "etiqueta": "Dormitorios",
+      "tipo": "numero",
+      "control": "slider",
+      "min": 1.0,
+      "max": 5.0,
+      "paso": 1,
+      "valor": 4.0
+    },
+    {
+      "columna": "NroBanios",
+      "etiqueta": "NroBanios",
+      "tipo": "numero",
+      "control": "slider",
+      "min": 1.0,
+      "max": 5.0,
+      "paso": 1,
+      "valor": 4.0
+    },
+    {
+      "columna": "Nro_pisos",
+      "etiqueta": "Nro_pisos",
+      "tipo": "numero",
+      "control": "slider",
+      "min": 1.0,
+      "max": 8.0,
+      "paso": 1,
+      "valor": 2.0
+    },
+    {
+      "columna": "Cocheras",
+      "etiqueta": "Cocheras",
+      "tipo": "numero",
+      "control": "slider",
+      "min": 0.0,
+      "max": 6.0,
+      "paso": 1,
+      "valor": 2.0
+    },
+    {
+      "columna": "Antiguedad",
+      "etiqueta": "Antiguedad",
+      "tipo": "numero",
+      "control": "slider",
+      "min": 1.0,
+      "max": 9.0,
+      "paso": 1,
+      "valor": 3.0
+    },
+    {
+      "columna": "Piscina",
+      "etiqueta": "Piscina",
+      "tipo": "numero",
+      "control": "casilla",
+      "valor": 0
+    },
+    {
+      "columna": "Terraza",
+      "etiqueta": "Terraza",
+      "tipo": "numero",
+      "control": "casilla",
+      "valor": 1
+    },
+    {
+      "columna": "Parrilla",
+      "etiqueta": "Parrilla",
+      "tipo": "numero",
+      "control": "casilla",
+      "valor": 0
+    },
+    {
+      "columna": "Sistema_de_seguridad",
+      "etiqueta": "Sistema_de_seguridad",
+      "tipo": "numero",
+      "control": "casilla",
+      "valor": 0
+    },
+    {
+      "columna": "Distrito",
+      "etiqueta": "Distrito",
+      "tipo": "categoria",
+      "control": "lista",
+      "opciones": [
+        "Ancon",
+        "Asia",
+        "Ate",
+        "Barranca",
+        "Barranco",
+        "Brenia",
+        "Caniete",
+        "Canta",
+        "Carabayllo",
+        "CercadoDeLima",
+        "CerroAzul",
+        "Chaclacayo",
+        "Chilca",
+        "Chorrillos",
+        "Cieneguilla",
+        "Comas",
+        "ElAgustino",
+        "Huacho",
+        "Huaura",
+        "Independencia",
+        "JesusMaria",
+        "LaMolina",
+        "LaVictoria",
+        "Lince",
+        "LosOlivos",
+        "Lurigancho",
+        "Lurin",
+        "MagdalenaDelMar",
+        "Mala",
+        "Miraflores",
+        "Pachacamac",
+        "Paramonga",
+        "Pucusana",
+        "PuebloLibre",
+        "PuentePiedra",
+        "PuntaHermosa",
+        "PuntaNegra",
+        "Quilmana",
+        "Rimac",
+        "SanAntonio",
+        "SanBorja",
+        "SanIsidro",
+        "SanJuanDeLurigancho",
+        "SanJuanDeMiraflores",
+        "SanLuis",
+        "SanMartinDePorres",
+        "SanMiguel",
+        "SantaAnita",
+        "SantaCruzDeCocachacra",
+        "SantaEulalia",
+        "SantaRosa",
+        "SantiagoDeSurco",
+        "Sayan",
+        "Surquillo",
+        "VillaElSalvador",
+        "VillaMariaDelTriunfo"
+      ],
+      "valor": "LaMolina"
+    },
+    {
+      "columna": "Estado_de_Inmueble",
+      "etiqueta": "Estado_de_Inmueble",
+      "tipo": "categoria",
+      "control": "lista",
+      "opciones": [
+        "A Remodelar",
+        "Bueno",
+        "Excelente",
+        "Muy bueno",
+        "NoEspecifica",
+        "Regular",
+        "Remodelado"
+      ],
+      "valor": "NoEspecifica"
+    },
+    {
+      "columna": "Luminosidad",
+      "etiqueta": "Luminosidad",
+      "tipo": "categoria",
+      "control": "lista",
+      "opciones": [
+        "Luminoso",
+        "Muy luminoso",
+        "NoEspecifica",
+        "Poco luminoso"
+      ],
+      "valor": "NoEspecifica"
+    }
+  ],
+  "regresion": {
+    "unidad": "USD",
+    "decimales": 2,
+    "residuo_inferior": -239139.7314,
+    "residuo_superior": 219968.5814,
+    "nivel_intervalo": "intervalo del 80 % según el error en prueba"
+  }
+}

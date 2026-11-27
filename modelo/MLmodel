@@ -1,0 +1,44 @@
+artifact_path: /Users/angelotacoj/Downloads/CIENCIA DE DATOS/Trabajo Final/mlruns/1/models/m-94e3e7c63d88482a94182c562bd1c7b9/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-94e3e7c63d88482a94182c562bd1c7b9
+model_size_bytes: 966004
+model_uuid: m-94e3e7c63d88482a94182c562bd1c7b9
+prompts: null
+run_id: 6f269662e4b541cebcbfff938118e9f8
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "Area_total_m2", "required": true}, {"type":
+    "double", "name": "Area_constr_m2", "required": true}, {"type": "double", "name":
+    "Dormitorios", "required": true}, {"type": "double", "name": "NroBanios", "required":
+    true}, {"type": "double", "name": "Nro_pisos", "required": true}, {"type": "double",
+    "name": "Cocheras", "required": true}, {"type": "double", "name": "Antiguedad",
+    "required": true}, {"type": "double", "name": "Piscina", "required": true}, {"type":
+    "double", "name": "Terraza", "required": true}, {"type": "double", "name": "Parrilla",
+    "required": true}, {"type": "double", "name": "Sistema_de_seguridad", "required":
+    true}, {"type": "string", "name": "Distrito", "required": true}, {"type": "string",
+    "name": "Estado_de_Inmueble", "required": true}, {"type": "string", "name": "Luminosidad",
+    "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-11-27 21:41:03.881331'
