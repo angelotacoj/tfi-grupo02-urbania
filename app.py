@@ -47,16 +47,16 @@ COLUMNAS_CAT = [
 COLUMNAS_ORDEN = COLUMNAS_NUM + COLUMNAS_CAT
 
 DISTRITOS_RESPALDO = [
-    "Ancón", "Ate", "Barranco", "Bellavista", "Breña", "Carabayllo", "CercadoDeLima",
+    "Ancon", "Ate", "Barranco", "Brenia", "Carabayllo", "CercadoDeLima",
     "Chaclacayo", "Chorrillos", "Cieneguilla", "Comas", "ElAgustino", "Independencia",
-    "JesusMaria", "LaMolina", "LaPerla", "LaPunta", "LaVictoria", "Lince", "LosOlivos",
-    "Lurigancho", "Lurin", "MagdalenaDelMar", "Miraflores", "Pachacamac", "PuebloLibre",
-    "PuentePiedra", "PuntaHermosa", "PuntaNegra", "Rimac", "SanBartolo", "SanBorja",
-    "SanIsidro", "SanJuanDeLurigancho", "SanJuanDeMiraflores", "SanLuis",
-    "SanMartinDePorres", "SanMiguel", "SantaAnita", "SantaMariaDelMar", "SantaRosa",
-    "SantiagoDeSurco", "Surquillo", "VillaElSalvador", "VillaMariaDelTriunfo",
+    "JesusMaria", "LaMolina", "LaVictoria", "Lince", "LosOlivos", "Lurigancho",
+    "Lurin", "MagdalenaDelMar", "Miraflores", "Pachacamac", "Pucusana", "PuebloLibre",
+    "PuentePiedra", "PuntaHermosa", "PuntaNegra", "Rimac", "SanBorja", "SanIsidro",
+    "SanJuanDeLurigancho", "SanJuanDeMiraflores", "SanLuis", "SanMartinDePorres",
+    "SanMiguel", "SantaAnita", "SantaRosa", "SantiagoDeSurco", "Surquillo",
+    "VillaElSalvador", "VillaMariaDelTriunfo",
 ]
-ESTADOS_RESPALDO = ["A remodelar", "Bueno", "En construccion", "Excelente", "Muy bueno", "NoEspecifica", "Regular"]
+ESTADOS_RESPALDO = ["A Remodelar", "Bueno", "Excelente", "Muy bueno", "NoEspecifica", "Regular", "Remodelado"]
 LUMINOSIDAD_RESPALDO = ["Luminoso", "Muy luminoso", "NoEspecifica", "Poco luminoso"]
 
 # 1. Carga única del modelo campeón y configuración al iniciar el servidor
@@ -103,13 +103,13 @@ def aplicar_regla_negocio(estimacion, lim_inf, lim_sup, distrito, estado, antigu
             f"(arquitectura, mármol, frente a parque/golf) antes de firmar exclusividad. "
             f"Rango sugerido de negociación: US$ {estimacion:,.0f} a US$ {lim_sup:,.0f}."
         )
-    if estado == "A remodelar" or antiguedad >= 6:
+    if str(estado).strip().lower() == "a remodelar" or antiguedad >= 6:
         return (
             f"ESTRATEGIA DE ROTACIÓN ÁGIL (US$ {usd_m2:,.0f}/m²): Inmueble de mayor antigüedad o por remodelar. "
             f"Publicar en el tramo competitivo inferior-medio (US$ {lim_inf:,.0f} a US$ {estimacion:,.0f}) "
             f"destacando potencial constructivo del terreno para captar ofertas en menos de 45 días."
         )
-    if estado in {"Excelente", "Muy bueno"} and antiguedad <= 3:
+    if estado in {"Excelente", "Muy bueno", "Remodelado"} and antiguedad <= 3:
         ancla = min(lim_sup, estimacion * 1.05)
         return (
             f"ESTRATEGIA DEFENSA DE VALOR (US$ {usd_m2:,.0f}/m²): Propiedad moderna en óptimo estado. "
